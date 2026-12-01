@@ -1,4 +1,4 @@
-branches: master
+branches: master simplex
 postgresql: True
 
 -- services aren't supported on Travis on macOS
